@@ -1,0 +1,6 @@
+{
+  "name": "Ovozli Yordamchi",
+  "description": "Qo'ng'iroqlar va SMS xabarlarni ovozda o'quvchi hamda ovozli buyruqlar bilan boshqariladigan yordamchi ilova.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
